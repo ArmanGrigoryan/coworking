@@ -1,0 +1,261 @@
+{
+  "skip": "Skip to content",
+  "nav": {
+    "language": "Language",
+    "admin": "Staff login",
+    "plans": "Plans",
+    "tour": "Book a tour",
+    "pass": "Day pass",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacy notice (placeholder)",
+    "demo": "Werkplek is a portfolio demo. Prices, members and desks are fictional."
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "home": "Back to home"
+  },
+  "login": {
+    "title": "Staff login",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "invalid": "Wrong email or password.",
+    "demoHint": "Demo accounts: owner@coworking.demo or host@coworking.demo, password demo1234"
+  },
+  "contact": {
+    "title": "Contact us",
+    "name": "Your name",
+    "email": "Email",
+    "topic": "Topic",
+    "body": "Your message",
+    "bodyHint": "At least 10 characters.",
+    "hp": "Leave this field empty",
+    "submit": "Send message",
+    "submitting": "Sending…",
+    "privacy": "We keep your name, email and message only to answer you.",
+    "thanksTitle": "Thank you!",
+    "thanks": "Your message is in. We reply within two working days.",
+    "lead": "Questions about private offices, events or invoicing. We reply within one working day."
+  },
+  "conterr": {
+    "INVALID": "Please check the form: a name, a valid email, a topic and a message of at least 10 characters.",
+    "SPAM": "Your message looks like spam and was not sent.",
+    "TOO_MANY": "Too many messages from this email today.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "messages": "Messages",
+      "activity": "Activity",
+      "signOut": "Sign out",
+      "tours": "Tours",
+      "passes": "Day passes",
+      "members": "Members",
+      "plans": "Plans"
+    },
+    "forbidden": "You do not have access to this page.",
+    "done": "Saved.",
+    "save": "Save",
+    "create": "Create",
+    "delete": "Delete",
+    "edit": "Edit",
+    "open": "Open",
+    "empty": "Nothing here yet.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Mark handled",
+      "reopen": "Reopen"
+    },
+    "activity": {
+      "title": "Activity history"
+    },
+    "errors": {
+      "INVALID": "Please check the input.",
+      "NOT_FOUND": "That item does not exist.",
+      "DUPLICATE": "That already exists.",
+      "SPAM": "Rejected as spam.",
+      "TOO_MANY": "Too many requests.",
+      "BAD_STATE": "That is not possible in the current state.",
+      "FORBIDDEN": "You are not allowed to do that.",
+      "NOT_STARTED": "That is only possible once it has started."
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "tours": "Upcoming tours",
+      "today": "Day passes today",
+      "left": "Passes still on offer today",
+      "hot": "Hot desk members",
+      "members": "Active members"
+    },
+    "tr": {
+      "title": "Tours",
+      "done": "Done",
+      "noshow": "No-show",
+      "cancel": "Cancel",
+      "status": {
+        "BOOKED": "Booked",
+        "DONE": "Done",
+        "NO_SHOW": "No-show",
+        "CANCELLED": "Cancelled"
+      }
+    },
+    "ps": {
+      "title": "Day passes",
+      "day": "Day",
+      "used": "Used",
+      "noshow": "No-show",
+      "capacity": "{booked} booked of {capacity} (hot desk members: {hot})"
+    },
+    "mb": {
+      "title": "Members",
+      "new": "Add a member",
+      "name": "Name",
+      "email": "Email",
+      "plan": "Plan",
+      "active": "Active",
+      "note": "Hot desk members lower the number of day passes: each counts as 0.6 desk on weekdays."
+    },
+    "pn": {
+      "title": "Plans",
+      "euros": "Price (EUR)",
+      "perksEn": "Perks, English (one per line)",
+      "perksNl": "Perks, Dutch (one per line)",
+      "perksFr": "Perks, French (one per line)",
+      "active": "On sale"
+    }
+  },
+  "meta": {
+    "homeTitle": "Werkplek Coworking Ghent – find the plan that fits your days",
+    "homeDesc": "Demo coworking space: tell us how many days a month you work and see the cheapest plan, book a tour or a day pass with real availability.",
+    "plansTitle": "Plans and prices – Werkplek",
+    "plansDesc": "Day pass, flex pack, hot desk or your own desk, and a calculator for the cheapest choice.",
+    "tourTitle": "Book a tour – Werkplek",
+    "tourDesc": "Pick a free hour on a weekday and come and see the space.",
+    "passTitle": "Book a day pass – Werkplek",
+    "passDesc": "See how many desks are left on a day and book one."
+  },
+  "demoBanner": "Demo website – fictional space. Booking is free in this demo: no payment is taken and no email is sent.",
+  "privacy": {
+    "title": "Privacy notice (placeholder)",
+    "p1": "This is a demo website. Replace this text with your real privacy notice before going live.",
+    "p2": "A tour or day pass stores your name, email (and phone for a tour) and the time you chose, only to run the booking. Your pass page is a private link and is not indexed. Demo data is wiped when the demo is reset.",
+    "p3": "No cookies are used for tracking and no payment details are collected."
+  },
+  "day": {
+    "1": "Monday",
+    "2": "Tuesday",
+    "3": "Wednesday",
+    "4": "Thursday",
+    "5": "Friday",
+    "6": "Saturday",
+    "7": "Sunday"
+  },
+  "home": {
+    "kicker": "Coworking · Ghent",
+    "title": "Pay for the days you actually work.",
+    "lead": "Tell us how many days a month you come in and we show the cheapest plan, with the break-even point. Then book a tour or a day pass.",
+    "cta": "Find my plan",
+    "ctaTour": "Book a tour",
+    "plansTitle": "Plans",
+    "why1": "Honest recommendation",
+    "why1d": "We compare a day pass, a flex pack and a hot desk for your own number of days.",
+    "why2": "Real availability",
+    "why2d": "Day passes only exist for desks that members leave free.",
+    "why3": "One tour per hour",
+    "why3d": "A host walks you around, so each hour has one visitor."
+  },
+  "pl": {
+    "title": "Plans and prices",
+    "lead": "All prices include VAT. Monthly plans can be stopped at the end of any month.",
+    "perDay": "per day",
+    "perPack": "per pack of {n} days",
+    "perMonth": "per month",
+    "calcTitle": "Which plan is cheapest for me?",
+    "days": "Days I come in per month",
+    "best": "Cheapest: {plan} at {cost} a month",
+    "row": "{plan}: {cost} a month",
+    "breakEven": "A hot desk beats day passes from {n} days a month.",
+    "ownDesk": "Almost every working day? Think about your own desk with 24/7 access.",
+    "invalid": "Enter a number of days from 1 to 23.",
+    "flexNote": "Flex pack: the days are valid for three months, so the monthly figure counts packs over three months."
+  },
+  "plan": {
+    "DAY_PASS": "Day pass",
+    "FLEX_10": "Flex pack",
+    "HOT_DESK": "Hot desk",
+    "DEDICATED": "Dedicated desk"
+  },
+  "tour": {
+    "title": "Book a tour",
+    "lead": "Thirty minutes with a host, on a weekday between 10:00 and 16:00. One visitor per hour.",
+    "day": "Day",
+    "show": "Show free hours",
+    "rule": "At least 24 hours ahead, up to 14 days. Monday to Friday.",
+    "none": "No free hours that day. Try another day.",
+    "pick": "Pick an hour",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "submit": "Book this tour",
+    "privacy": "We only use your details to run this tour.",
+    "hp": "Leave this field empty",
+    "thanksTitle": "Tour booked",
+    "thanksText": "See you on {when}. A host will meet you at the front desk."
+  },
+  "tourerr": {
+    "INVALID": "Please check your name, email and phone.",
+    "NOT_OFFERED": "That hour is not available. Pick a free hour.",
+    "SLOT_TAKEN": "Someone just booked that hour. Pick another one.",
+    "TOO_MANY": "You already have two tours booked.",
+    "SPAM": "This looks like spam, so it was not sent.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "pass": {
+    "title": "Book a day pass",
+    "lead": "One desk for one day, Monday to Friday, from 09:00. Passes are limited: members use part of the shared desks.",
+    "day": "Day",
+    "check": "Check availability",
+    "left": "{n} of {total} day passes left",
+    "full": "Fully booked that day",
+    "rule": "Up to 30 days ahead. Today only before 09:00. Free cancellation until 18:00 the day before.",
+    "name": "Full name",
+    "email": "Email",
+    "submit": "Book this pass",
+    "privacy": "We only use your details to run this booking.",
+    "hp": "Leave this field empty"
+  },
+  "passerr": {
+    "INVALID": "Please check your name and email.",
+    "BAD_DATE": "Pick a weekday from today (before 09:00) or tomorrow, up to 30 days ahead.",
+    "FULL": "No day passes are left that day.",
+    "DUPLICATE": "You already have a day pass for that day.",
+    "TOO_MANY": "Too many bookings from this email today.",
+    "SPAM": "This looks like spam, so it was not sent.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "ps": {
+    "title": "Your day pass",
+    "newNote": "Day pass booked. Keep this page: the link is private and it is how you cancel.",
+    "status": {
+      "BOOKED": "Booked",
+      "USED": "Used",
+      "NO_SHOW": "No-show",
+      "CANCELLED": "Cancelled"
+    },
+    "day": "Day",
+    "cancel": "Cancel this pass",
+    "policy": "Free until 18:00 the day before. Later, until 09:00, you can still cancel but the pass is counted as used.",
+    "nowFree": "If you cancel now: free",
+    "nowLate": "If you cancel now: late (the pass counts as used)",
+    "late": "late cancellation",
+    "cancelledFree": "Pass cancelled. Nothing is due.",
+    "cancelledLate": "Pass cancelled late: it counts as used."
+  },
+  "pserr": {
+    "BAD_STATE": "This pass can no longer be changed.",
+    "NOT_FOUND": "Pass not found."
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "skip": "Naar de inhoud",
+  "nav": {
+    "language": "Taal",
+    "admin": "Personeel",
+    "plans": "Abonnementen",
+    "tour": "Rondleiding",
+    "pass": "Dagpas",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacyverklaring (plaatshouder)",
+    "demo": "Werkplek is een portfolio-demo. Prijzen, leden en bureaus zijn fictief."
+  },
+  "errors": {
+    "notFound": "Pagina niet gevonden",
+    "home": "Terug naar home"
+  },
+  "login": {
+    "title": "Personeel inloggen",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "submit": "Aanmelden",
+    "invalid": "Verkeerd e-mailadres of wachtwoord.",
+    "demoHint": "Demo-accounts: owner@coworking.demo of host@coworking.demo, wachtwoord demo1234"
+  },
+  "contact": {
+    "title": "Neem contact op",
+    "name": "Je naam",
+    "email": "E-mail",
+    "topic": "Onderwerp",
+    "body": "Je bericht",
+    "bodyHint": "Minstens 10 tekens.",
+    "hp": "Laat dit veld leeg",
+    "submit": "Bericht versturen",
+    "submitting": "Bezig met verzenden…",
+    "privacy": "We bewaren je naam, e-mail en bericht enkel om je te antwoorden.",
+    "thanksTitle": "Bedankt!",
+    "thanks": "Je bericht is binnen. We antwoorden binnen twee werkdagen.",
+    "lead": "Vragen over privékantoren, evenementen of facturatie. We antwoorden binnen één werkdag."
+  },
+  "conterr": {
+    "INVALID": "Controleer het formulier: een naam, een geldig e-mailadres, een onderwerp en een bericht van minstens 10 tekens.",
+    "SPAM": "Je bericht lijkt spam en werd niet verstuurd.",
+    "TOO_MANY": "Te veel berichten van dit e-mailadres vandaag.",
+    "generic": "Er ging iets mis. Probeer het opnieuw."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Overzicht",
+      "messages": "Berichten",
+      "activity": "Activiteit",
+      "signOut": "Afmelden",
+      "tours": "Rondleidingen",
+      "passes": "Dagpassen",
+      "members": "Leden",
+      "plans": "Abonnementen"
+    },
+    "forbidden": "Je hebt geen toegang tot deze pagina.",
+    "done": "Opgeslagen.",
+    "save": "Opslaan",
+    "create": "Maken",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "open": "Openen",
+    "empty": "Hier staat nog niets.",
+    "ms": {
+      "title": "Berichten",
+      "markHandled": "Markeer afgehandeld",
+      "reopen": "Heropenen"
+    },
+    "activity": {
+      "title": "Activiteitengeschiedenis"
+    },
+    "errors": {
+      "INVALID": "Controleer de invoer.",
+      "NOT_FOUND": "Dat item bestaat niet.",
+      "DUPLICATE": "Dat bestaat al.",
+      "SPAM": "Afgewezen als spam.",
+      "TOO_MANY": "Te veel aanvragen.",
+      "BAD_STATE": "Dat is niet mogelijk in de huidige toestand.",
+      "FORBIDDEN": "Dat mag je niet doen.",
+      "NOT_STARTED": "Dat kan pas zodra het begonnen is."
+    },
+    "dashboard": {
+      "title": "Overzicht",
+      "tours": "Komende rondleidingen",
+      "today": "Dagpassen vandaag",
+      "left": "Nog aangeboden passen vandaag",
+      "hot": "Hot desk-leden",
+      "members": "Actieve leden"
+    },
+    "tr": {
+      "title": "Rondleidingen",
+      "done": "Gedaan",
+      "noshow": "Niet komen opdagen",
+      "cancel": "Annuleren",
+      "status": {
+        "BOOKED": "Geboekt",
+        "DONE": "Gedaan",
+        "NO_SHOW": "Niet komen opdagen",
+        "CANCELLED": "Geannuleerd"
+      }
+    },
+    "ps": {
+      "title": "Dagpassen",
+      "day": "Dag",
+      "used": "Gebruikt",
+      "noshow": "Niet komen opdagen",
+      "capacity": "{booked} geboekt van {capacity} (hot desk-leden: {hot})"
+    },
+    "mb": {
+      "title": "Leden",
+      "new": "Lid toevoegen",
+      "name": "Naam",
+      "email": "E-mail",
+      "plan": "Abonnement",
+      "active": "Actief",
+      "note": "Hot desk-leden verlagen het aantal dagpassen: elk telt als 0,6 bureau op weekdagen."
+    },
+    "pn": {
+      "title": "Abonnementen",
+      "euros": "Prijs (EUR)",
+      "perksEn": "Voordelen, Engels (één per lijn)",
+      "perksNl": "Voordelen, Nederlands (één per lijn)",
+      "perksFr": "Voordelen, Frans (één per lijn)",
+      "active": "Te koop"
+    }
+  },
+  "meta": {
+    "homeTitle": "Werkplek Coworking Gent – vind het abonnement dat bij je dagen past",
+    "homeDesc": "Demo-coworkingruimte: zeg hoeveel dagen per maand je werkt en zie het goedkoopste abonnement, boek een rondleiding of dagpas met echte beschikbaarheid.",
+    "plansTitle": "Abonnementen en prijzen – Werkplek",
+    "plansDesc": "Dagpas, flexpakket, hot desk of een eigen bureau, en een rekenhulp voor de goedkoopste keuze.",
+    "tourTitle": "Een rondleiding boeken – Werkplek",
+    "tourDesc": "Kies een vrij uur op een weekdag en kom de ruimte bekijken.",
+    "passTitle": "Een dagpas boeken – Werkplek",
+    "passDesc": "Zie hoeveel bureaus er een dag nog vrij zijn en boek er een."
+  },
+  "demoBanner": "Demowebsite – fictieve ruimte. Boeken is gratis in deze demo: er wordt niets betaald en geen e-mail verstuurd.",
+  "privacy": {
+    "title": "Privacyverklaring (plaatshouder)",
+    "p1": "Dit is een demowebsite. Vervang deze tekst door je echte privacyverklaring voordat je live gaat.",
+    "p2": "Een rondleiding of dagpas bewaart je naam, e-mail (en telefoon bij een rondleiding) en het gekozen tijdstip, enkel om de boeking uit te voeren. Je paspagina is een privélink en wordt niet geïndexeerd. Demogegevens worden gewist wanneer de demo wordt gereset.",
+    "p3": "Er worden geen cookies voor tracking gebruikt en er worden geen betaalgegevens verzameld."
+  },
+  "day": {
+    "1": "Maandag",
+    "2": "Dinsdag",
+    "3": "Woensdag",
+    "4": "Donderdag",
+    "5": "Vrijdag",
+    "6": "Zaterdag",
+    "7": "Zondag"
+  },
+  "home": {
+    "kicker": "Coworking · Gent",
+    "title": "Betaal voor de dagen dat je écht werkt.",
+    "lead": "Zeg hoeveel dagen per maand je komt en we tonen het goedkoopste abonnement, met het kantelpunt. Boek dan een rondleiding of dagpas.",
+    "cta": "Vind mijn abonnement",
+    "ctaTour": "Rondleiding boeken",
+    "plansTitle": "Abonnementen",
+    "why1": "Eerlijk advies",
+    "why1d": "We vergelijken een dagpas, flexpakket en hot desk voor jouw aantal dagen.",
+    "why2": "Echte beschikbaarheid",
+    "why2d": "Dagpassen bestaan enkel voor bureaus die leden vrijlaten.",
+    "why3": "Eén rondleiding per uur",
+    "why3d": "Een host gaat met je rond, dus elk uur heeft één bezoeker."
+  },
+  "pl": {
+    "title": "Abonnementen en prijzen",
+    "lead": "Alle prijzen zijn inclusief btw. Maandabonnementen kun je op het einde van elke maand stopzetten.",
+    "perDay": "per dag",
+    "perPack": "per pakket van {n} dagen",
+    "perMonth": "per maand",
+    "calcTitle": "Welk abonnement is het goedkoopst voor mij?",
+    "days": "Dagen per maand dat ik kom",
+    "best": "Goedkoopst: {plan} aan {cost} per maand",
+    "row": "{plan}: {cost} per maand",
+    "breakEven": "Een hot desk wint van dagpassen vanaf {n} dagen per maand.",
+    "ownDesk": "Bijna elke werkdag? Overweeg een eigen bureau met 24/7 toegang.",
+    "invalid": "Vul een aantal dagen van 1 tot 23 in.",
+    "flexNote": "Flexpakket: de dagen zijn drie maanden geldig, dus het maandbedrag telt pakketten over drie maanden."
+  },
+  "plan": {
+    "DAY_PASS": "Dagpas",
+    "FLEX_10": "Flexpakket",
+    "HOT_DESK": "Hot desk",
+    "DEDICATED": "Vast bureau"
+  },
+  "tour": {
+    "title": "Een rondleiding boeken",
+    "lead": "Dertig minuten met een host, op een weekdag tussen 10:00 en 16:00. Eén bezoeker per uur.",
+    "day": "Dag",
+    "show": "Toon vrije uren",
+    "rule": "Minstens 24 uur vooraf, tot 14 dagen. Maandag tot vrijdag.",
+    "none": "Geen vrije uren die dag. Probeer een andere dag.",
+    "pick": "Kies een uur",
+    "name": "Volledige naam",
+    "email": "E-mail",
+    "phone": "Telefoon",
+    "submit": "Boek deze rondleiding",
+    "privacy": "We gebruiken je gegevens enkel om deze rondleiding te organiseren.",
+    "hp": "Laat dit veld leeg",
+    "thanksTitle": "Rondleiding geboekt",
+    "thanksText": "Tot dan op {when}. Een host ontvangt je aan de receptie."
+  },
+  "tourerr": {
+    "INVALID": "Controleer je naam, e-mail en telefoon.",
+    "NOT_OFFERED": "Dat uur is niet beschikbaar. Kies een vrij uur.",
+    "SLOT_TAKEN": "Iemand heeft dat uur net geboekt. Kies een ander.",
+    "TOO_MANY": "Je hebt al twee rondleidingen geboekt.",
+    "SPAM": "Dit lijkt spam, dus het werd niet verstuurd.",
+    "generic": "Er ging iets mis. Probeer opnieuw."
+  },
+  "pass": {
+    "title": "Een dagpas boeken",
+    "lead": "Eén bureau voor één dag, maandag tot vrijdag, vanaf 09:00. Passen zijn beperkt: leden gebruiken een deel van de gedeelde bureaus.",
+    "day": "Dag",
+    "check": "Beschikbaarheid bekijken",
+    "left": "{n} van {total} dagpassen over",
+    "full": "Volgeboekt die dag",
+    "rule": "Tot 30 dagen vooruit. Vandaag enkel voor 09:00. Gratis annuleren tot 18:00 de dag voor.",
+    "name": "Volledige naam",
+    "email": "E-mail",
+    "submit": "Boek deze pas",
+    "privacy": "We gebruiken je gegevens enkel om deze boeking uit te voeren.",
+    "hp": "Laat dit veld leeg"
+  },
+  "passerr": {
+    "INVALID": "Controleer je naam en e-mail.",
+    "BAD_DATE": "Kies een weekdag vanaf vandaag (voor 09:00) of morgen, tot 30 dagen vooruit.",
+    "FULL": "Er zijn die dag geen dagpassen meer.",
+    "DUPLICATE": "Je hebt voor die dag al een dagpas.",
+    "TOO_MANY": "Te veel boekingen van dit e-mailadres vandaag.",
+    "SPAM": "Dit lijkt spam, dus het werd niet verstuurd.",
+    "generic": "Er ging iets mis. Probeer opnieuw."
+  },
+  "ps": {
+    "title": "Je dagpas",
+    "newNote": "Dagpas geboekt. Bewaar deze pagina: de link is privé en zo annuleer je.",
+    "status": {
+      "BOOKED": "Geboekt",
+      "USED": "Gebruikt",
+      "NO_SHOW": "Niet komen opdagen",
+      "CANCELLED": "Geannuleerd"
+    },
+    "day": "Dag",
+    "cancel": "Deze pas annuleren",
+    "policy": "Gratis tot 18:00 de dag voor. Later, tot 09:00, kun je nog annuleren maar telt de pas als gebruikt.",
+    "nowFree": "Als je nu annuleert: gratis",
+    "nowLate": "Als je nu annuleert: te laat (de pas telt als gebruikt)",
+    "late": "late annulering",
+    "cancelledFree": "Pas geannuleerd. Er is niets verschuldigd.",
+    "cancelledLate": "Pas laat geannuleerd: hij telt als gebruikt."
+  },
+  "pserr": {
+    "BAD_STATE": "Deze pas kan niet meer gewijzigd worden.",
+    "NOT_FOUND": "Pas niet gevonden."
+  }
+}

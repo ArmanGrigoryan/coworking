@@ -1,0 +1,261 @@
+{
+  "skip": "Aller au contenu",
+  "nav": {
+    "language": "Langue",
+    "admin": "Connexion équipe",
+    "plans": "Formules",
+    "tour": "Visite",
+    "pass": "Pass journée",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Notice de confidentialité (espace réservé)",
+    "demo": "Werkplek est une démo de portfolio. Prix, membres et bureaux sont fictifs."
+  },
+  "errors": {
+    "notFound": "Page introuvable",
+    "home": "Retour à l'accueil"
+  },
+  "login": {
+    "title": "Connexion équipe",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "invalid": "E-mail ou mot de passe incorrect.",
+    "demoHint": "Comptes démo : owner@coworking.demo ou host@coworking.demo, mot de passe demo1234"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "name": "Votre nom",
+    "email": "E-mail",
+    "topic": "Sujet",
+    "body": "Votre message",
+    "bodyHint": "Au moins 10 caractères.",
+    "hp": "Laissez ce champ vide",
+    "submit": "Envoyer le message",
+    "submitting": "Envoi…",
+    "privacy": "Nous gardons votre nom, e-mail et message uniquement pour vous répondre.",
+    "thanksTitle": "Merci !",
+    "thanks": "Votre message est bien reçu. Nous répondons sous deux jours ouvrables.",
+    "lead": "Questions sur les bureaux privés, les événements ou la facturation. Nous répondons sous un jour ouvrable."
+  },
+  "conterr": {
+    "INVALID": "Vérifiez le formulaire : un nom, un e-mail valide, un sujet et un message d'au moins 10 caractères.",
+    "SPAM": "Votre message ressemble à du spam et n'a pas été envoyé.",
+    "TOO_MANY": "Trop de messages de cet e-mail aujourd'hui.",
+    "generic": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "messages": "Messages",
+      "activity": "Activité",
+      "signOut": "Se déconnecter",
+      "tours": "Visites",
+      "passes": "Pass journée",
+      "members": "Membres",
+      "plans": "Formules"
+    },
+    "forbidden": "Vous n'avez pas accès à cette page.",
+    "done": "Enregistré.",
+    "save": "Enregistrer",
+    "create": "Créer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "open": "Ouvrir",
+    "empty": "Rien ici pour le moment.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Marquer traité",
+      "reopen": "Rouvrir"
+    },
+    "activity": {
+      "title": "Historique d'activité"
+    },
+    "errors": {
+      "INVALID": "Vérifiez la saisie.",
+      "NOT_FOUND": "Cet élément n'existe pas.",
+      "DUPLICATE": "Cela existe déjà.",
+      "SPAM": "Rejeté comme spam.",
+      "TOO_MANY": "Trop de demandes.",
+      "BAD_STATE": "Ce n'est pas possible dans l'état actuel.",
+      "FORBIDDEN": "Vous n'êtes pas autorisé à faire cela.",
+      "NOT_STARTED": "Ce n'est possible qu'une fois commencé."
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "tours": "Visites à venir",
+      "today": "Pass du jour",
+      "left": "Pass encore proposés aujourd'hui",
+      "hot": "Membres poste flexible",
+      "members": "Membres actifs"
+    },
+    "tr": {
+      "title": "Visites",
+      "done": "Effectuée",
+      "noshow": "Absence",
+      "cancel": "Annuler",
+      "status": {
+        "BOOKED": "Réservée",
+        "DONE": "Effectuée",
+        "NO_SHOW": "Absence",
+        "CANCELLED": "Annulée"
+      }
+    },
+    "ps": {
+      "title": "Pass journée",
+      "day": "Jour",
+      "used": "Utilisé",
+      "noshow": "Absence",
+      "capacity": "{booked} réservés sur {capacity} (membres poste flexible : {hot})"
+    },
+    "mb": {
+      "title": "Membres",
+      "new": "Ajouter un membre",
+      "name": "Nom",
+      "email": "E-mail",
+      "plan": "Formule",
+      "active": "Actif",
+      "note": "Les membres poste flexible réduisent le nombre de pass : chacun compte pour 0,6 bureau en semaine."
+    },
+    "pn": {
+      "title": "Formules",
+      "euros": "Prix (EUR)",
+      "perksEn": "Avantages, anglais (un par ligne)",
+      "perksNl": "Avantages, néerlandais (un par ligne)",
+      "perksFr": "Avantages, français (un par ligne)",
+      "active": "En vente"
+    }
+  },
+  "meta": {
+    "homeTitle": "Werkplek Coworking Gand – trouvez la formule qui correspond à vos jours",
+    "homeDesc": "Espace de coworking de démonstration : indiquez combien de jours par mois vous travaillez et voyez la formule la moins chère, réservez une visite ou un pass avec la vraie disponibilité.",
+    "plansTitle": "Formules et prix – Werkplek",
+    "plansDesc": "Pass journée, pack flex, poste flexible ou bureau dédié, et un calculateur de la formule la moins chère.",
+    "tourTitle": "Réserver une visite – Werkplek",
+    "tourDesc": "Choisissez une heure libre un jour ouvrable et venez voir l'espace.",
+    "passTitle": "Réserver un pass journée – Werkplek",
+    "passDesc": "Voyez combien de bureaux restent libres un jour donné et réservez-en un."
+  },
+  "demoBanner": "Site de démonstration – espace fictif. La réservation est gratuite dans cette démo : aucun paiement, aucun e-mail.",
+  "privacy": {
+    "title": "Notice de confidentialité (espace réservé)",
+    "p1": "Ceci est un site de démonstration. Remplacez ce texte par votre véritable notice de confidentialité avant la mise en ligne.",
+    "p2": "Une visite ou un pass conserve votre nom, e-mail (et téléphone pour une visite) et l'heure choisie, uniquement pour gérer la réservation. Votre page de pass est un lien privé et n'est pas indexée. Les données de démo sont effacées lors de la réinitialisation.",
+    "p3": "Aucun cookie de suivi n'est utilisé et aucune donnée de paiement n'est collectée."
+  },
+  "day": {
+    "1": "Lundi",
+    "2": "Mardi",
+    "3": "Mercredi",
+    "4": "Jeudi",
+    "5": "Vendredi",
+    "6": "Samedi",
+    "7": "Dimanche"
+  },
+  "home": {
+    "kicker": "Coworking · Gand",
+    "title": "Payez les jours où vous travaillez vraiment.",
+    "lead": "Dites-nous combien de jours par mois vous venez et nous montrons la formule la moins chère, avec le seuil de rentabilité. Réservez ensuite une visite ou un pass.",
+    "cta": "Trouver ma formule",
+    "ctaTour": "Réserver une visite",
+    "plansTitle": "Formules",
+    "why1": "Conseil honnête",
+    "why1d": "Nous comparons un pass journée, un pack flex et un poste flexible pour votre nombre de jours.",
+    "why2": "Vraie disponibilité",
+    "why2d": "Les pass journée n'existent que pour les bureaux que les membres laissent libres.",
+    "why3": "Une visite par heure",
+    "why3d": "Un hôte vous accompagne, donc chaque heure n'a qu'un visiteur."
+  },
+  "pl": {
+    "title": "Formules et prix",
+    "lead": "Tous les prix incluent la TVA. Les formules mensuelles peuvent être arrêtées à la fin de chaque mois.",
+    "perDay": "par jour",
+    "perPack": "par pack de {n} jours",
+    "perMonth": "par mois",
+    "calcTitle": "Quelle formule est la moins chère pour moi ?",
+    "days": "Jours par mois où je viens",
+    "best": "Le moins cher : {plan} à {cost} par mois",
+    "row": "{plan} : {cost} par mois",
+    "breakEven": "Un poste flexible bat les pass journée dès {n} jours par mois.",
+    "ownDesk": "Presque tous les jours ouvrables ? Pensez à votre propre bureau avec accès 24 h/24.",
+    "invalid": "Indiquez un nombre de jours de 1 à 23.",
+    "flexNote": "Pack flex : les jours sont valables trois mois, le chiffre mensuel compte donc les packs sur trois mois."
+  },
+  "plan": {
+    "DAY_PASS": "Pass journée",
+    "FLEX_10": "Pack flex",
+    "HOT_DESK": "Poste flexible",
+    "DEDICATED": "Bureau dédié"
+  },
+  "tour": {
+    "title": "Réserver une visite",
+    "lead": "Trente minutes avec un hôte, un jour ouvrable entre 10 h et 16 h. Un visiteur par heure.",
+    "day": "Jour",
+    "show": "Afficher les heures libres",
+    "rule": "Au moins 24 heures à l'avance, jusqu'à 14 jours. Du lundi au vendredi.",
+    "none": "Aucune heure libre ce jour-là. Essayez un autre jour.",
+    "pick": "Choisissez une heure",
+    "name": "Nom complet",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "submit": "Réserver cette visite",
+    "privacy": "Nous n'utilisons vos données que pour organiser cette visite.",
+    "hp": "Laissez ce champ vide",
+    "thanksTitle": "Visite réservée",
+    "thanksText": "À {when}. Un hôte vous accueillera à l'accueil."
+  },
+  "tourerr": {
+    "INVALID": "Vérifiez votre nom, e-mail et téléphone.",
+    "NOT_OFFERED": "Cette heure n'est pas disponible. Choisissez une heure libre.",
+    "SLOT_TAKEN": "Quelqu'un vient de réserver cette heure. Choisissez-en une autre.",
+    "TOO_MANY": "Vous avez déjà deux visites réservées.",
+    "SPAM": "Cela ressemble à du spam, donc rien n'a été envoyé.",
+    "generic": "Une erreur est survenue. Réessayez."
+  },
+  "pass": {
+    "title": "Réserver un pass journée",
+    "lead": "Un bureau pour un jour, du lundi au vendredi, dès 9 h. Les pass sont limités : les membres utilisent une partie des bureaux partagés.",
+    "day": "Jour",
+    "check": "Voir la disponibilité",
+    "left": "{n} pass sur {total} restants",
+    "full": "Complet ce jour-là",
+    "rule": "Jusqu'à 30 jours. Aujourd'hui seulement avant 9 h. Annulation gratuite jusqu'à 18 h la veille.",
+    "name": "Nom complet",
+    "email": "E-mail",
+    "submit": "Réserver ce pass",
+    "privacy": "Nous n'utilisons vos données que pour gérer cette réservation.",
+    "hp": "Laissez ce champ vide"
+  },
+  "passerr": {
+    "INVALID": "Vérifiez votre nom et e-mail.",
+    "BAD_DATE": "Choisissez un jour ouvrable à partir d'aujourd'hui (avant 9 h) ou demain, jusqu'à 30 jours.",
+    "FULL": "Il ne reste plus de pass ce jour-là.",
+    "DUPLICATE": "Vous avez déjà un pass pour ce jour.",
+    "TOO_MANY": "Trop de réservations pour cet e-mail aujourd'hui.",
+    "SPAM": "Cela ressemble à du spam, donc rien n'a été envoyé.",
+    "generic": "Une erreur est survenue. Réessayez."
+  },
+  "ps": {
+    "title": "Votre pass journée",
+    "newNote": "Pass réservé. Gardez cette page : le lien est privé et c'est ainsi que vous annulez.",
+    "status": {
+      "BOOKED": "Réservé",
+      "USED": "Utilisé",
+      "NO_SHOW": "Absence",
+      "CANCELLED": "Annulé"
+    },
+    "day": "Jour",
+    "cancel": "Annuler ce pass",
+    "policy": "Gratuit jusqu'à 18 h la veille. Plus tard, jusqu'à 9 h, vous pouvez encore annuler mais le pass compte comme utilisé.",
+    "nowFree": "Si vous annulez maintenant : gratuit",
+    "nowLate": "Si vous annulez maintenant : tardif (le pass compte comme utilisé)",
+    "late": "annulation tardive",
+    "cancelledFree": "Pass annulé. Rien n'est dû.",
+    "cancelledLate": "Pass annulé tardivement : il compte comme utilisé."
+  },
+  "pserr": {
+    "BAD_STATE": "Ce pass ne peut plus être modifié.",
+    "NOT_FOUND": "Pass introuvable."
+  }
+}
